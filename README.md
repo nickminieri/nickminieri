@@ -38,13 +38,13 @@ I'm **Nicholas Minieri**, an Applications Engineer at The Okonite Company by day
 
 ### 🚀 Featured Projects
 
-**The ...Keep family** (iOS, SwiftUI + SwiftData, local-first and privacy-focused: no accounts, no ads, no third-party SDKs, nothing about you collected). All seven are live on the App Store. Updated November 2026.
+**The ...Keep family** (iOS, SwiftUI + SwiftData, local-first and privacy-focused: no accounts, no ads, no third-party SDKs, nothing about you collected). All seven are live on the App Store. Updated December 2026.
 
 - **[QuitKeep: Quit Vaping & Habits](https://apps.apple.com/us/app/id6784056917)**
   Quit vaping, smoking, drinking or any habit and watch one tree grow with every day you win. Craving SOS, a mission a day, Live Activities for the first 72 hours, iPhone Duo layouts, a cut-down plan for people who taper instead of stopping at once, and a tree that can follow the real seasons. English, German, French.
 
 - **[HeartKeep: No Contact Tracker](https://apps.apple.com/us/app/id6787455540)**
-  Breakup recovery and no-contact tracking, one day at a time, with a garden that grows as you heal. Quiet hours puts a Screen Time pause in front of the apps where you would look. English, German, French.
+  Breakup recovery and no-contact tracking, one day at a time, with a garden that grows as you heal. Quiet hours puts a free Screen Time pause in front of up to three apps where you would look. English, German, French.
 
 - **[DoseKeep: Medication Reminder](https://apps.apple.com/us/app/id6783024511)**
   Pill, vitamin and pet-medication reminders with a night-sky view of the day. As-needed doses counted against your own 24-hour limit, a medication list for appointments, and logging by Siri, Control Center or the Action button. English, German, French.
