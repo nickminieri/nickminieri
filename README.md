@@ -49,7 +49,7 @@ I'm **Nicholas Minieri**, an Applications Engineer at The Okonite Company by day
 - **[DoseKeep: Medication Reminder](https://apps.apple.com/us/app/id6783024511)**
   Pill, vitamin and pet-medication reminders with a night-sky view of the day. As-needed doses counted against your own 24-hour limit, a medication list for appointments, and logging by Siri, Control Center or the Action button. English, German, French.
 
-- **[ScrollKeep: Stop Doomscrolling](https://apps.apple.com/us/app/id6813714616)**
+- **[ScrollKeep: Stop Scrolling](https://apps.apple.com/us/app/id6813714616)**
   Shuts the feed until tonight with Screen Time shields, then gives the evening back. English, German.
 
 - **[BetKeep: Quit Gambling](https://apps.apple.com/us/app/id6811402448)**
