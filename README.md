@@ -38,7 +38,7 @@ No account and no ads in any of them. All seven are live on the App Store.
 
 Swift and SwiftUI, SwiftData on the device, StoreKit 2, WidgetKit, Live Activities, App Intents and the Screen Time APIs. Store screenshots and releases run through my own Python tools over the App Store Connect API.
 
-[LinkedIn](http://linkedin.com/in/nicholas-minieri) · [nicholasminieri@gmail.com](mailto:nicholasminieri@gmail.com)
+[LinkedIn](http://linkedin.com/in/nicholas-minieri)
 
 ## Goals for 2027
 
