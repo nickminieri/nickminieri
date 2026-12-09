@@ -19,7 +19,7 @@ No account and no ads in any of them. All seven are live on the App Store.
 | <img src="icons/heartkeep.png" width="44" alt=""> | **HeartKeep: No Contact Tracker** | A no contact tracker after a breakup: a quiet day counter, a garden that grows with every day you keep, and a journal for the texts you will never send. | English, German, French | [App Store](https://apps.apple.com/us/app/id6787455540) |
 | <img src="icons/dosekeep.png" width="44" alt=""> | **DoseKeep: Medication Reminder** | A medication reminder without a subscription: reminders that follow up when you forget, a refill countdown, and one list for parents, kids and pets. | English, German, French | [App Store](https://apps.apple.com/us/app/id6783024511) |
 | <img src="icons/scrollkeep.png" width="44" alt=""> | **ScrollKeep: Stop Scrolling** | Shuts the apps you choose from morning until tonight with Apple's Screen Time shield, and counts every reach you don't open. | English, German | [App Store](https://apps.apple.com/us/app/id6813714616) |
-| <img src="icons/betkeep.png" width="44" alt=""> | **BetKeep: Quit Gambling** | Helps you quit gambling: blocks betting apps and sites, counts the nights you win and keeps the money you would have lost. | English, German | [App Store](https://apps.apple.com/us/app/id6811402448) |
+| <img src="icons/betkeep.png" width="44" alt=""> | **Quit Gambling: BetKeep Blocker** | Helps you quit gambling: blocks betting apps and sites, counts the nights you win and keeps the money you would have lost. | English, German | [App Store](https://apps.apple.com/us/app/id6811402448) |
 | <img src="icons/babykeep.png" width="44" alt=""> | **BabyKeep: Baby Tracker & Log** | A private, gentle way to keep your newborn's day: feeds, sleep, diapers, growth and milestones. | English | [App Store](https://apps.apple.com/us/app/id6788453754) |
 | <img src="icons/biblekeep.png" width="44" alt=""> | **BibleKeep: Daily Bible Lessons** | One short Bible lesson a day for beginners: read the passage, then hear it explained in plain words. | English | [App Store](https://apps.apple.com/us/app/id6794950894) |
 
@@ -49,4 +49,4 @@ Swift and SwiftUI, SwiftData on the device, StoreKit 2, WidgetKit, Live Activiti
 
 Thanks for stopping by. Say hello any time.
 
-Updated December 8, 2026
+Updated December 9, 2026
