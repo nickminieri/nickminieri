@@ -15,7 +15,7 @@ No account and no ads in any of them. All seven are live on the App Store.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | What it does | Languages | |
 |---|---|---|---|---|
-| <img src="icons/quitkeep.png" width="44" alt=""> | **QuitKeep: Quit Vaping & Habits** | Quit vaping, smoking or drinking and watch a tree grow with every day you keep. | English, German, French | [App Store](https://apps.apple.com/us/app/id6784056917) |
+| <img src="icons/quitkeep.png" width="44" alt=""> | **QuitKeep: Quit Vaping & Habits** | Count your days and money kept, and watch a tree grow with every day you keep off vaping, smoking or drinking. | English, German, French | [App Store](https://apps.apple.com/us/app/id6784056917) |
 | <img src="icons/heartkeep.png" width="44" alt=""> | **HeartKeep: No Contact Tracker** | A no contact tracker after a breakup: a quiet day counter, a garden that grows with every day you keep, and a journal for the texts you will never send. | English, German, French | [App Store](https://apps.apple.com/us/app/id6787455540) |
 | <img src="icons/dosekeep.png" width="44" alt=""> | **DoseKeep: Medication Reminder** | A medication reminder without a subscription: reminders that follow up when you forget, a refill countdown, and one list for parents, kids and pets. | English, German, French | [App Store](https://apps.apple.com/us/app/id6783024511) |
 | <img src="icons/scrollkeep.png" width="44" alt=""> | **ScrollKeep: Stop Scrolling** | Shuts the apps you choose from morning until tonight with Apple's Screen Time shield, and counts every reach you don't open. | English, German | [App Store](https://apps.apple.com/us/app/id6813714616) |
