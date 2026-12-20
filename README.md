@@ -49,4 +49,4 @@ Swift and SwiftUI, SwiftData on the device, StoreKit 2, WidgetKit, Live Activiti
 
 Thanks for stopping by. Say hello any time.
 
-Updated December 9, 2026
+Updated December 20, 2026
