@@ -15,20 +15,20 @@ No account and no ads in any of them. All seven are live on the App Store.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | What it does | Languages | |
 |---|---|---|---|---|
-| <img src="icons/quitkeep.png" width="44" alt=""> | **QuitKeep: Quit Vaping & Habits** | Count your days and money kept, and watch a tree grow with every day you keep off vaping, smoking or drinking. | English, German, French | [App Store](https://apps.apple.com/us/app/id6784056917) |
-| <img src="icons/heartkeep.png" width="44" alt=""> | **HeartKeep: No Contact Tracker** | A no contact tracker after a breakup: a quiet day counter, a garden that grows with every day you keep, and a journal for the texts you will never send. | English, German, French | [App Store](https://apps.apple.com/us/app/id6787455540) |
-| <img src="icons/dosekeep.png" width="44" alt=""> | **DoseKeep: Medication Reminder** | A medication reminder without a subscription: reminders that follow up when you forget, a refill countdown, and one list for parents, kids and pets. | English, German, French | [App Store](https://apps.apple.com/us/app/id6783024511) |
-| <img src="icons/scrollkeep.png" width="44" alt=""> | **ScrollKeep: Stop Scrolling** | Shuts the apps you choose from morning until tonight with Apple's Screen Time shield, and counts every reach you don't open. | English, German | [App Store](https://apps.apple.com/us/app/id6813714616) |
-| <img src="icons/betkeep.png" width="44" alt=""> | **Quit Gambling: BetKeep Blocker** | Helps you quit gambling: blocks betting apps and sites, counts the nights you win and keeps the money you would have lost. | English, German | [App Store](https://apps.apple.com/us/app/id6811402448) |
-| <img src="icons/babykeep.png" width="44" alt=""> | **BabyKeep: Baby Tracker & Log** | A private, gentle way to keep your newborn's day: feeds, sleep, diapers, growth and milestones. | English | [App Store](https://apps.apple.com/us/app/id6788453754) |
-| <img src="icons/biblekeep.png" width="44" alt=""> | **BibleKeep: Daily Bible Lessons** | One short Bible lesson a day for beginners: read the passage, then hear it explained in plain words. | English | [App Store](https://apps.apple.com/us/app/id6794950894) |
+| <img src="icons/quitkeep.png?v=2" width="44" alt=""> | **QuitKeep: Quit Vaping & Habits** | Count your days and money kept, and watch a tree grow with every day you keep off vaping, smoking or drinking. | English, German, French | [App Store](https://apps.apple.com/us/app/id6784056917) |
+| <img src="icons/heartkeep.png?v=2" width="44" alt=""> | **HeartKeep: No Contact Tracker** | A no contact tracker after a breakup: a quiet day counter, a garden that grows with every day you keep, and a journal for the texts you will never send. | English, German, French | [App Store](https://apps.apple.com/us/app/id6787455540) |
+| <img src="icons/dosekeep.png?v=2" width="44" alt=""> | **DoseKeep: Medication Reminder** | A medication reminder without a subscription: reminders that follow up when you forget, a refill countdown, and one list for parents, kids and pets. | English, German, French | [App Store](https://apps.apple.com/us/app/id6783024511) |
+| <img src="icons/scrollkeep.png?v=2" width="44" alt=""> | **ScrollKeep: Stop Scrolling** | Shuts the apps you choose from morning until tonight with Apple's Screen Time shield, and counts every reach you don't open. | English, German | [App Store](https://apps.apple.com/us/app/id6813714616) |
+| <img src="icons/betkeep.png?v=2" width="44" alt=""> | **Quit Gambling: BetKeep Blocker** | Helps you quit gambling: blocks betting apps and sites, counts the nights you win and keeps the money you would have lost. | English, German | [App Store](https://apps.apple.com/us/app/id6811402448) |
+| <img src="icons/babykeep.png?v=2" width="44" alt=""> | **BabyKeep: Baby Tracker & Log** | A private, gentle way to keep your newborn's day: feeds, sleep, diapers, growth and milestones. | English | [App Store](https://apps.apple.com/us/app/id6788453754) |
+| <img src="icons/biblekeep.png?v=2" width="44" alt=""> | **BibleKeep: Daily Bible Lessons** | One short Bible lesson a day for beginners: read the passage, then hear it explained in plain words. | English | [App Store](https://apps.apple.com/us/app/id6794950894) |
 
 ## Games
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Game | What it is | Status | |
 |---|---|---|---|---|
-| <img src="icons/lanternfall.png" width="44" alt=""> | **Lanternfall: Forest Tactics** | A turn-based tactics game for one thumb. Your lantern is the weapon. | Live, English | [App Store](https://apps.apple.com/us/app/id6809476686) |
-| <img src="icons/meadowknight.png" width="44" alt=""> | **Meadow Knight** | A pixel-art RPG for iPhone. | In development | [Site](https://nickminieri.github.io/meadowknight/) |
+| <img src="icons/lanternfall.png?v=2" width="44" alt=""> | **Lanternfall: Forest Tactics** | A turn-based tactics game for one thumb. Your lantern is the weapon. | Live, English | [App Store](https://apps.apple.com/us/app/id6809476686) |
+| <img src="icons/meadowknight.png?v=2" width="44" alt=""> | **Meadow Knight** | A pixel-art RPG for iPhone. | In development | [Site](https://nickminieri.github.io/meadowknight/) |
 
 ## Other projects
 
